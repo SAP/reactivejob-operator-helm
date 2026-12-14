@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   reactivejob-operator:
   - apiVersion: v2
+    appVersion: v0.1.67
+    created: "2026-12-14T07:33:40.135929362Z"
+    description: A Helm chart for https://github.com/sap/reactivejob-operator
+    digest: 3fe1c5d1c521813324a82ec65749f7fa6b4cadf21657d3b04151103fbf85051c
+    name: reactivejob-operator
+    type: application
+    urls:
+    - https://github.com/SAP/reactivejob-operator-helm/releases/download/0.1.71/reactivejob-operator-0.1.71.tgz
+    version: 0.1.71
+  - apiVersion: v2
     appVersion: v0.1.66
     created: "2026-12-07T07:25:48.079891689Z"
     description: A Helm chart for https://github.com/sap/reactivejob-operator
@@ -711,4 +721,4 @@ entries:
     urls:
     - https://github.com/SAP/reactivejob-operator-helm/releases/download/0.1.0/reactivejob-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-07T07:25:48.075707507Z"
+generated: "2026-12-14T07:33:40.131577652Z"
